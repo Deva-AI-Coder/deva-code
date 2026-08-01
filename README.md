@@ -1,2 +1,3 @@
 # deva-code
-this is my first git repositary
+This is my first git Repositary.
+Author - Devadarshan
